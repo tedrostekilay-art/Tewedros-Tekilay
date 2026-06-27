@@ -1,0 +1,6 @@
+{
+  "name": "BGR Youth Council",
+  "description": "Official application of the Benishangul-Gumuz Region Youth Council, empowering young people with opportunities, advocacy, registration, and AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
